@@ -404,6 +404,7 @@ Estamos construindo uma coleção de Skills e Rules específicas para AEC. Tópi
 | [BEXEL Manager](https://bexelmanager.com/) | Gestão 5D BIM com simulações 4D+5D e IA. |
 | [OpenConstructionERP](https://openconstructionerp.com/) | Estimativa de construção gratuita e open-source. 55K+ itens de custo, 21 idiomas, takeoff com IA de PDFs/fotos/CAD. |
 | [Bidwright](https://github.com/braedonsaunders/bidwright) | Workflow completo de licitação AI-native — intake, takeoff, precificação, cronograma e propostas em PDF. Open-source (MIT). |
+| [OpenQTO](https://github.com/kareem-sf/openqto) | Motor determinístico offline de quantificação (QTO) e skill para agentes de IA com suporte a AutoCAD (DWG/DXF), PDFs de engenharia e Revit/OpenBIM (IFC), exportando planilhas Excel com fórmulas vivas e provas visuais (Source-Available, PolyForm Noncommercial 1.0.0). |
 
 ### 📋 Gestão de Projetos & Planejamento
 
